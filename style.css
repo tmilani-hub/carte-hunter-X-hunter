@@ -1,0 +1,17 @@
+body {
+	border-radius: 5px;
+	background-color: black;
+}
+h2 {
+	border-radius: 5px;
+	background-color: beige;
+	color: black;
+}
+p {
+	background-color: beige;
+	color: black;
+}
+img {
+	border: solid 5px;
+	border-color: beige;
+}
